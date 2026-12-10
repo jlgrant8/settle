@@ -1,0 +1,33 @@
+
+[
+  {
+    "id": 1,
+    "title": "The Antikythera Mechanism",
+    "era": "Ancient Greece · Around 2,000 years ago",
+    "category": "Archaeology",
+    "fact": "Discovered in a shipwreck off the Greek island of Antikythera, this extraordinary ancient device contained a complex arrangement of gears. It was used to calculate and predict astronomical events, including eclipses.",
+    "image": "images/antikythera.jpg",
+    "source": "The National Archaeological Museum of Athens",
+    "url": "https://www.namuseum.gr/"
+  },
+  {
+    "id": 2,
+    "title": "The World's Oldest Known Cave Art",
+    "era": "Prehistoric · Indonesia",
+    "category": "Archaeology",
+    "fact": "Archaeologists have discovered ancient cave paintings in Indonesia depicting animals and human figures. Some are tens of thousands of years old, offering a glimpse into the symbolic world of early humans.",
+    "image": "images/cave-art.jpg",
+    "source": "Nature",
+    "url": "https://www.nature.com/"
+  },
+  {
+    "id": 3,
+    "title": "The Burgess Shale",
+    "era": "Cambrian Period · 508 million years ago",
+    "category": "Geology",
+    "fact": "The Burgess Shale in Canada preserves an extraordinary collection of ancient marine fossils, including soft-bodied animals that are rarely preserved elsewhere. It gives us an incredible glimpse into early animal life.",
+    "image": "images/burgess-shale.jpg",
+    "source": "Royal Ontario Museum",
+    "url": "https://www.rom.on.ca/"
+  }
+]
